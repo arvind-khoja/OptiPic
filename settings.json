@@ -1,0 +1,11 @@
+{
+    "presets": {
+        "jpg": 80,
+        "png": 80,
+        "heic": 35
+    },
+    "suffix": "_compressed",
+    "output_dir": "C:\\Users\\Khoja\\Downloads\\UIC",
+    "same_folder": true,
+    "keep_metadata": true
+}

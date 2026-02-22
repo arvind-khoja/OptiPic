@@ -1,0 +1,17 @@
+# PyInstaller build files
+build/
+*.spec
+
+# Python environments and caches
+venv/
+__pycache__/
+*.pyc
+
+# Local application settings (Contains User paths and preferences)
+settings.json
+
+# Test images used during development
+test*.png
+test*.heic
+test*.heif
+test*.jpg
